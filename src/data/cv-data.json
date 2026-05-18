@@ -1,0 +1,17 @@
+{
+  "PROFILE": {
+    "NAME": "Victor de Moraes",
+    "EMAIL": "victor.moraeis@gmail.com",
+    "LOCATION": "Olinda, Pernambuco, Brazil | Remote",
+    "SOCIALS": {
+      "LINKEDIN": "https://linkedin.com/in/victor-cmoraes",
+      "GITHUB": "https://github.com/victorcmoraes"
+    }
+  },
+  "CV_SECTIONS": {
+    "leadership": false,
+    "experience": true,
+    "skills": true,
+    "education": false
+  }
+}
