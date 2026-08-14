@@ -1,12 +1,12 @@
 ---
 title: "Data Automation Engine"
-description: "Operational data automation workflow with Python, SQL, PostgreSQL, Docker, CI/CD, validation, reporting, logs, and error summaries."
+description: "Portfolio-ready Python CLI for CSV validation, deterministic reports, logs, and rejected-record summaries."
 date: "2026-05-15"
 draft: false
 repoURL: "https://github.com/victorcmoraes/data-automation-engine"
 ---
 
-Data Automation Engine is an operational data automation workflow built with Python, SQL, PostgreSQL, Docker, tests, and CI/CD. It demonstrates spreadsheet ingestion, business rule validation, data transformation, reporting, logs, error summaries, and optional PowerShell support for Windows/Azure-style operational environments without exposing private client data.
+Data Automation Engine is a small, reproducible Python CLI for validating operational CSV records and producing clean output, rejected-record details, a summary, and a run log without exposing private client data.
 
 ## Overview
 
@@ -15,30 +15,26 @@ The project models a practical data workflow: receive input files, validate busi
 ## Tech Stack
 
 - Python
-- Pandas or Polars
-- SQL
-- PostgreSQL
-- Docker
+- CSV and standard-library data processing
 - Automated tests
 - GitHub Actions
-- PowerShell scripts when useful for Windows/Azure workflows
 
 ## Architecture
 
 - CLI/API entry point for operational jobs.
-- Spreadsheet ingestion and schema validation.
-- Rule engine for data quality checks.
-- Report generation and simulated asset output.
-- Error summary for support and reprocessing.
+- CSV ingestion and schema validation.
+- Deterministic rules for IDs, names, and positive amounts.
+- Clean output plus rejected-record details.
+- Summary and run log for support and reprocessing.
 
 ## Production Practices
 
 - CI/CD pipeline with GitHub Actions.
-- Docker-based local execution.
-- Relational database examples with PostgreSQL.
+- Reproducible local CLI execution.
+- Tests for valid, invalid, and malformed input.
 - Logs and error files for traceability.
 - Clear separation between input, processing, output, and operational reporting.
 
 ## Operational Notes
 
-The repository is designed as a public replacement for confidential automation work: it demonstrates SQL, data automation, backend/data engineering, workflow automation, operational data, and production-ready delivery practices.
+The repository is designed as a public replacement for confidential automation work: it demonstrates data validation, workflow automation, operational reporting, and production-minded delivery practices.
