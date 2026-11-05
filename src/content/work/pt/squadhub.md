@@ -1,16 +1,16 @@
 ---
 company: "SquadHub"
-role: "Engenheiro de Software | Backend, Integracoes & Production Systems"
+role: "Engenheiro de Software | Backend, Integrações & Sistemas em Produção"
 location: "Remoto, Brasil"
 dateStart: "2024-01-01"
 dateEnd: "current"
 type: "Tempo integral"
 highlights:
-  - "Desenvolvi e mantive integracoes de APIs REST usando Python, Java, SQL e bancos relacionais, sincronizando dados operacionais entre CRMs, sistemas internos e APIs de terceiros."
-  - "Arquiteturei workflows automatizados de dados e servicos backend com webhooks, logs, tratamento de erros e rotinas de reprocessamento, reduzindo trabalho manual operacional em 80%."
-  - "Gerenciei e otimizei bancos Oracle SQL e SQL Server com queries complexas, stored procedures, validacao de dados e suporte a Business Intelligence."
-  - "Integrei WhatsApp Business Cloud API a workflows internos, lidando com eventos assincronos de webhook, validacao de payloads, consistencia de dados e rastreabilidade operacional."
-  - "Apliquei praticas de software em producao com Docker, Git, Linux, testes automatizados, CI/CD, scripts de automacao e ambientes Microsoft/Azure quando necessario."
+  - "Desenvolvi e mantive integrações de APIs REST usando Python, Java, SQL e bancos relacionais, sincronizando dados operacionais entre CRMs, sistemas internos e APIs de terceiros."
+  - "Arquitetei workflows automatizados de dados e serviços backend com webhooks, logs, tratamento de erros e rotinas de reprocessamento, reduzindo trabalho manual operacional em 80%."
+  - "Gerenciei e otimizei bancos Oracle SQL e SQL Server com queries complexas, stored procedures, validação de dados e suporte a Business Intelligence."
+  - "Integrei WhatsApp Business Cloud API a workflows internos, lidando com eventos assíncronos de webhook, validação de payloads, consistência de dados e rastreabilidade operacional."
+  - "Apliquei práticas de software em produção com Docker, Git, Linux, testes automatizados, CI/CD, scripts de automação e ambientes Microsoft/Azure quando necessário."
 tools:
   - "Python"
   - "Java"

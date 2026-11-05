@@ -17,7 +17,7 @@ export const HOME: Metadata = {
 
 export const BLOG: Metadata = {
   TITLE: "Blog",
-  DESCRIPTION: "A collection of articles on topics I am passionate about.",
+  DESCRIPTION: "Notes on backend systems, integrations, and testing.",
 };
 
 export const WORK: Metadata = {
@@ -28,7 +28,7 @@ export const WORK: Metadata = {
 export const PROJECTS: Metadata = {
   TITLE: "Projects",
   DESCRIPTION:
-    "A collection of my projects, with links to repositories and demos.",
+    "Case studies of systems I built or worked on, and public projects with their repositories.",
 };
 
 export const SOCIALS: Socials = Array.from(Object.entries(cvData.PROFILE.SOCIALS)).map(([key, value]) => ({

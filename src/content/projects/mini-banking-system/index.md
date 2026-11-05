@@ -4,6 +4,14 @@ description: "Full-stack banking demo with Spring Boot, Angular, transactional t
 date: "2026-08-14"
 draft: false
 repoURL: "https://github.com/victorcmoraes/mini-banking-system"
+kind: "project"
+cvOrder: 3
+cvTitle: "Mini Banking System | Spring Boot, Angular"
+cvTitlePt: "Mini Banking System | Spring Boot, Angular"
+cvBullets:
+  - "Full-stack demo with transactional transfers, replay-safe idempotency keys, layered architecture, Docker and GitHub Actions CI for backend and frontend."
+cvBulletsPt:
+  - "Demo full-stack com transferências transacionais, chaves de idempotência seguras contra replay, arquitetura em camadas, Docker e CI no GitHub Actions para backend e frontend."
 ---
 
 Mini Banking System is a portfolio-ready full-stack application that models account lookup, statements, and money transfers with transactional consistency and replay-safe idempotency keys.

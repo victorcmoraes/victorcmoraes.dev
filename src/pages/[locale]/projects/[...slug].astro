@@ -66,6 +66,12 @@ const { Content } = await project.render();
           )}
         </nav>
       )}
+      {project.data.repoNote && (
+        <div class="animate text-sm">{project.data.repoNote}</div>
+      )}
+      {project.data.stack && (
+        <div class="animate text-sm">{project.data.stack.join(" · ")}</div>
+      )}
     </div>
     <article class="animate">
       <Content />

@@ -5,6 +5,7 @@ export function formatDate(date: Date, locale: Locale) {
     month: "short",
     day: "2-digit",
     year: "numeric",
+    timeZone: "UTC",
   }).format(date);
 }
 
