@@ -235,15 +235,18 @@ function buildDocument(variant) {
 // ---------- staleness check ----------
 
 function inputsHash() {
+  // Hash relative, forward-slash paths in a fixed order so Windows and Linux builds agree.
   const files = [
     cvDataPath,
     fileURLToPathSafe(import.meta.url),
     ...variants.map((v) => v.templatePath),
     ...["work", "education", "skills", "projects"].flatMap((c) => listMarkdown(path.join(contentDir, c))),
-  ].sort();
+  ]
+    .map((file) => ({ file, rel: path.relative(root, file).split(path.sep).join("/") }))
+    .sort((a, b) => (a.rel < b.rel ? -1 : a.rel > b.rel ? 1 : 0));
   const hash = createHash("sha256");
-  for (const file of files) {
-    hash.update(path.relative(root, file).replace(/\\/g, "/"));
+  for (const { file, rel } of files) {
+    hash.update(rel);
     hash.update(readFileSync(file, "utf8").replace(/\r\n/g, "\n"));
   }
   return hash.digest("hex");
