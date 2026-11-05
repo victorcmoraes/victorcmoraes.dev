@@ -16,7 +16,7 @@ export async function GET(context: APIContext) {
     (post) => !post.data.draft && isEntryInLocale(post.id, locale),
   );
   const projects = (await getCollection("projects")).filter(
-    (project) => !project.data.draft,
+    (project) => !project.data.draft && isEntryInLocale(project.id, locale),
   );
 
   const items = [...blog, ...projects].sort(
@@ -28,9 +28,7 @@ export async function GET(context: APIContext) {
     description: t("rss.description"),
     site: context.site!.toString(),
     items: items.map((item) => {
-      const slug = item.collection === "blog"
-        ? stripLocalePrefixFromSlug(item.slug, locale)
-        : item.slug;
+      const slug = stripLocalePrefixFromSlug(item.slug, locale);
 
       return {
         title: item.data.title,

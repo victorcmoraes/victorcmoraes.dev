@@ -1,0 +1,15 @@
+---
+import Container from "@components/Container.astro";
+import Link from "@components/Link.astro";
+import PageLayout from "@layouts/PageLayout.astro";
+---
+
+<PageLayout title="404" description="Page not found / Página não encontrada" locale="en">
+  <Container>
+    <div class="animate space-y-6">
+      <div class="font-semibold text-black dark:text-white">404</div>
+      <p>This page does not exist. <Link href="/en/">Go to the home page</Link> or <Link href="/en/projects/">see the case studies</Link>.</p>
+      <p lang="pt-BR">Esta página não existe. <Link href="/pt/">Ir para o início</Link> ou <Link href="/pt/projects/">ver os estudos de caso</Link>.</p>
+    </div>
+  </Container>
+</PageLayout>

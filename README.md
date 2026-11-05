@@ -18,7 +18,7 @@ The site pages and both resume PDFs are built from the same files:
 | --- | --- |
 | Name, contact, headline, summary, sections to include | `src/data/cv-data.json` |
 | Experience | `src/content/work/{en,pt}/` |
-| Projects and case studies (`cvOrder`, `cvTitle`, `cvBullets`, `*Pt` feed the PDF) | `src/content/projects/` |
+| Projects and case studies, one file per language (`cvOrder`, `cvTitle`, `cvBullets` feed the PDF) | `src/content/projects/{en,pt}/<slug>/` |
 | Skill groups | `src/content/skills/{en,pt}/` |
 | Education | `src/content/education/{en,pt}/` |
 | PDF layout (preamble only) | `src/lib/latex/resume.tex`, `src/lib/latex/curriculo.tex` |

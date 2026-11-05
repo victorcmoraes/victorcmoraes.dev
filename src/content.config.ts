@@ -48,12 +48,10 @@ const projects = defineCollection({
 		// Shown on the page when the code cannot be linked.
 		repoNote: z.string().optional(),
 		stack: z.array(z.string()).optional(),
-		// Resume fields: the PDF generator reads these, so the CV and the site share one source.
+		// Resume fields: the PDF generator reads these from projects/<locale>, so the CV and the site share one source.
 		cvOrder: z.number().optional(),
 		cvTitle: z.string().optional(),
-		cvTitlePt: z.string().optional(),
 		cvBullets: z.array(z.string()).optional(),
-		cvBulletsPt: z.array(z.string()).optional(),
 	}),
 });
 

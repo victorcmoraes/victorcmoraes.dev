@@ -7,11 +7,8 @@ repoURL: "https://github.com/victorcmoraes/data-automation-engine"
 kind: "project"
 cvOrder: 4
 cvTitle: "Data Automation Engine | Python CLI"
-cvTitlePt: "Data Automation Engine | CLI em Python"
 cvBullets:
   - "CSV validation with deterministic reports, rejected-record details and run logs; Pytest and GitHub Actions."
-cvBulletsPt:
-  - "Validação de CSV com relatórios determinísticos, detalhes de registros rejeitados e logs de execução; Pytest e GitHub Actions."
 ---
 
 Data Automation Engine is a small, reproducible Python CLI for validating operational CSV records and producing clean output, rejected-record details, a summary, and a run log without exposing private client data.

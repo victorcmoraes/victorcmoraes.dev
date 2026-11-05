@@ -1,7 +1,7 @@
 // Generates public/victor-moraes-cv-{en,pt}.pdf from the same sources the site renders:
 //   src/data/cv-data.json        profile, headline, summary, sections to include
 //   src/content/work/<locale>    experience
-//   src/content/projects         entries with cvOrder (cvTitle/cvBullets, *Pt for Portuguese)
+//   src/content/projects/<locale> entries with cvOrder (cvTitle, cvBullets)
 //   src/content/skills/<locale>  skill groups, sorted by `order`
 //   src/content/education/<locale>
 //
@@ -120,14 +120,13 @@ function loadSources(variant) {
   const education = readLocaleCollection("education", variant.id).sort(byStartDesc);
   const skills = readLocaleCollection("skills", variant.id).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 
-  const pt = variant.id === "pt";
-  const projects = listMarkdown(path.join(contentDir, "projects"))
+  const projects = listMarkdown(path.join(contentDir, "projects", variant.id))
     .map(parseFrontmatter)
     .filter((p) => !p.draft && typeof p.cvOrder === "number")
     .sort((a, b) => a.cvOrder - b.cvOrder)
     .map((p) => ({
-      title: (pt && p.cvTitlePt) || p.cvTitle || p.title,
-      bullets: (pt && p.cvBulletsPt) || p.cvBullets || [],
+      title: p.cvTitle || p.title,
+      bullets: p.cvBullets || [],
       repoURL: p.repoURL,
     }));
 

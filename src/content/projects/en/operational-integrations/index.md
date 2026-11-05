@@ -16,13 +16,9 @@ stack:
   - "Gmail API"
 cvOrder: 2
 cvTitle: "Operational Integrations | ERP, booking platform and Monday.com"
-cvTitlePt: "Integrações Operacionais | ERP, plataforma de reservas e Monday.com"
 cvBullets:
   - "Hourly ERP-to-Monday.com stock sync in Python with dry-run mode, approval-gated write-back, duplicate audits and scheduled GitHub Actions jobs."
   - "Serverless booking-confirmation pipeline on Vercel with Redis locks, per-recipient idempotency and human review before any document is e-mailed."
-cvBulletsPt:
-  - "Sincronização de estoque ERP → Monday.com de hora em hora em Python, com modo dry-run, escrita de volta só após aprovação, auditoria de duplicados e jobs agendados no GitHub Actions."
-  - "Pipeline serverless de confirmações de reserva na Vercel, com locks no Redis, idempotência por destinatário e revisão humana antes de qualquer envio de documentos."
 ---
 
 Most of my client work at SquadHub is integration between the tools a small business already uses: an ERP, a booking platform, an inbox and Monday.com as the place where the team works. Two of these systems show the pattern best.

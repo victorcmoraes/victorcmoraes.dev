@@ -10,8 +10,8 @@ import lora400 from "@fontsource/lora/files/lora-latin-400-normal.woff2";
 import lora600 from "@fontsource/lora/files/lora-latin-600-normal.woff2";
 
 import { ClientRouter } from "astro:transitions";
-import { SITE } from "@consts";
-import { toLocalizedPath, type Locale } from "@i18n/utils";
+import { SITE, SOCIALS } from "@consts";
+import { getPathWithoutLocale, locales, toLocalizedPath, type Locale } from "@i18n/utils";
 
 interface Props {
   title: string;
@@ -22,7 +22,27 @@ interface Props {
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
-const { title, description, locale, image = "/nano.png" } = Astro.props;
+const { title, description, locale, image = `/og-${locale}.png` } = Astro.props;
+const isErrorPage = /^\/404\/?$/.test(Astro.url.pathname);
+const ogLocale = { en: "en_US", pt: "pt_BR" } as const;
+const pathWithoutLocale = getPathWithoutLocale(Astro.url.pathname);
+const alternates = locales.map((l) => ({
+  hreflang: l === "pt" ? "pt-BR" : l,
+  href: new URL(toLocalizedPath(l, pathWithoutLocale), Astro.site).href,
+}));
+const xDefault = new URL(toLocalizedPath("en", pathWithoutLocale), Astro.site).href;
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: SITE.NAME,
+  url: new URL("/", Astro.site).href,
+  email: `mailto:${SITE.EMAIL}`,
+  jobTitle: "Software Engineer",
+  worksFor: { "@type": "Organization", name: "SquadHub" },
+  address: { "@type": "PostalAddress", addressLocality: "Olinda", addressRegion: "PE", addressCountry: "BR" },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Universidade Federal Rural de Pernambuco" },
+  sameAs: SOCIALS.map((social) => social.HREF),
+};
 const localizedRssPath = toLocalizedPath(locale, "rss.xml");
 ---
 
@@ -40,6 +60,12 @@ const localizedRssPath = toLocalizedPath(locale, "rss.xml");
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />
+{isErrorPage ? <meta name="robots" content="noindex" /> : (
+  <>
+    {alternates.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />)}
+    <link rel="alternate" hreflang="x-default" href={xDefault} />
+  </>
+)}
 
 <!-- Primary Meta Tags -->
 <title>{title}</title>
@@ -48,17 +74,24 @@ const localizedRssPath = toLocalizedPath(locale, "rss.xml");
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
-<meta property="og:url" content={Astro.url} />
+<meta property="og:url" content={canonicalURL} />
+<meta property="og:site_name" content={SITE.NAME} />
+<meta property="og:locale" content={ogLocale[locale]} />
+{locales.filter((l) => l !== locale).map((l) => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:image" content={new URL(image, Astro.url)} />
+<meta property="og:image" content={new URL(image, Astro.site)} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={title} />
 
 <!-- Twitter -->
 <meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content={Astro.url} />
+<meta property="twitter:url" content={canonicalURL} />
 <meta property="twitter:title" content={title} />
 <meta property="twitter:description" content={description} />
-<meta property="twitter:image" content={new URL(image, Astro.url)} />
+<meta property="twitter:image" content={new URL(image, Astro.site)} />
+<script type="application/ld+json" set:html={JSON.stringify(person)} />
 
 <ClientRouter  />
 

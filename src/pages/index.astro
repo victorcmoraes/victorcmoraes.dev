@@ -1,5 +1,27 @@
 ---
 export const prerender = false;
 
-return Astro.redirect("/en", 302);
+// Send Portuguese-preferring browsers to /pt, everyone else to /en.
+function preferredLocale(header: string | null): "en" | "pt" {
+  const ranked = (header ?? "")
+    .split(",")
+    .map((part) => {
+      const [tag, ...params] = part.trim().toLowerCase().split(";");
+      const q = params.find((p) => p.trim().startsWith("q="));
+      return { tag, q: q ? Number(q.trim().slice(2)) || 0 : 1 };
+    })
+    .filter((entry) => entry.tag)
+    .sort((a, b) => b.q - a.q);
+  for (const { tag } of ranked) {
+    if (tag.startsWith("pt")) return "pt";
+    if (tag.startsWith("en")) return "en";
+  }
+  return "en";
+}
+
+const locale = preferredLocale(Astro.request.headers.get("accept-language"));
+return new Response(null, {
+  status: 302,
+  headers: { Location: `/${locale}/`, Vary: "Accept-Language" },
+});
 ---
