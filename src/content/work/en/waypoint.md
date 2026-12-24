@@ -6,10 +6,10 @@ dateStart: "2026-11-01"
 dateEnd: "current"
 type: "Contract"
 highlights:
-  - "Build and maintain production integrations in Python between the ERP, Monday.com and finance systems, with scheduled jobs, webhooks and automated tests."
-  - "Automated sending commercial proposals for e-signature straight from the sales board, with a lock against duplicate sends."
-  - "Built web dashboards to track finances and infrastructure."
-  - "Run IT infrastructure: networks, an AWS server with monitoring and backups, information security and technical support."
+  - "Own the company's technology: map processes with leadership and the teams, and fit the ERP and Monday.com to the operation."
+  - "Build and maintain integrations, automations and web applications in Python, with APIs, webhooks and automated tests."
+  - "Bring data from several systems together into metrics and dashboards for management."
+  - "Run Microsoft 365, cloud (AWS), networks, access and backups, and support users."
 tools:
   - "Python"
   - "REST APIs"
@@ -18,6 +18,7 @@ tools:
   - "GitHub Actions"
   - "Vercel"
   - "AWS"
+  - "Microsoft 365"
   - "PowerShell"
   - "Networking"
 ---
