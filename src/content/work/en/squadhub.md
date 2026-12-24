@@ -1,16 +1,16 @@
 ---
 company: "SquadHub"
-role: "Software Engineer | Backend, Integrations & Production Systems"
+role: "Software Developer | Backend & Integrations"
 location: "Remote"
 dateStart: "2024-01-01"
-dateEnd: "current"
+dateEnd: "2026-12-01"
 type: "Full-time"
 highlights:
+  - "Joined as an intern and was promoted three times, up to software developer and technical consultant."
   - "Built and maintained REST API integrations using Python, Java, SQL, and relational databases, synchronizing operational data between CRM systems, internal tools, and third-party APIs."
-  - "Architected automated data workflows and backend services with webhooks, logs, error handling, and reprocessing routines, reducing manual operational work by 80%."
+  - "Architected automated data workflows and backend services with webhooks, logs, error handling, and reprocessing routines."
   - "Managed and optimized Oracle SQL and SQL Server databases with complex queries, stored procedures, data validation, and business intelligence support."
   - "Integrated WhatsApp Business Cloud API into internal workflows, handling asynchronous webhook events, payload validation, data consistency, and operational traceability."
-  - "Applied production software practices with Docker, Git, Linux, automated tests, CI/CD, automation scripts, and Microsoft/Azure environments when needed."
 tools:
   - "Python"
   - "Java"

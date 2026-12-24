@@ -1,16 +1,16 @@
 ---
 company: "SquadHub"
-role: "Engenheiro de Software | Backend, Integrações & Sistemas em Produção"
+role: "Desenvolvedor de Software | Backend & Integrações"
 location: "Remoto, Brasil"
 dateStart: "2024-01-01"
-dateEnd: "current"
+dateEnd: "2026-12-01"
 type: "Tempo integral"
 highlights:
+  - "Entrei como estagiário e fui promovido três vezes, até desenvolvedor de software e consultor técnico."
   - "Desenvolvi e mantive integrações de APIs REST usando Python, Java, SQL e bancos relacionais, sincronizando dados operacionais entre CRMs, sistemas internos e APIs de terceiros."
-  - "Arquitetei workflows automatizados de dados e serviços backend com webhooks, logs, tratamento de erros e rotinas de reprocessamento, reduzindo trabalho manual operacional em 80%."
+  - "Arquitetei workflows automatizados de dados e serviços backend com webhooks, logs, tratamento de erros e rotinas de reprocessamento."
   - "Gerenciei e otimizei bancos Oracle SQL e SQL Server com queries complexas, stored procedures, validação de dados e suporte a Business Intelligence."
   - "Integrei WhatsApp Business Cloud API a workflows internos, lidando com eventos assíncronos de webhook, validação de payloads, consistência de dados e rastreabilidade operacional."
-  - "Apliquei práticas de software em produção com Docker, Git, Linux, testes automatizados, CI/CD, scripts de automação e ambientes Microsoft/Azure quando necessário."
 tools:
   - "Python"
   - "Java"

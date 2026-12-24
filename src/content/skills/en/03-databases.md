@@ -6,9 +6,6 @@ items:
   - "Oracle"
   - "SQL Server"
   - "relational modeling"
-  - "transactions"
   - "stored procedures"
-  - "complex queries"
-  - "data validation"
   - "query optimization"
 ---

@@ -21,7 +21,7 @@ cvBullets:
   - "Serverless booking-confirmation pipeline on Vercel with Redis locks, per-recipient idempotency and human review before any document is e-mailed."
 ---
 
-Most of my client work at SquadHub is integration between the tools a small business already uses: an ERP, a booking platform, an inbox and Monday.com as the place where the team works. Two of these systems show the pattern best.
+Most of my client work at SquadHub was integration between the tools a small business already uses: an ERP, a booking platform, an inbox and Monday.com as the place where the team works. Two of these systems show the pattern best.
 
 ## 1. ERP → Monday.com stock sync
 

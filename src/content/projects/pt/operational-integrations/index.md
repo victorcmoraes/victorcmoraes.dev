@@ -21,7 +21,7 @@ cvBullets:
   - "Pipeline serverless de confirmações de reserva na Vercel, com locks no Redis, idempotência por destinatário e revisão humana antes de qualquer envio de documentos."
 ---
 
-Boa parte do meu trabalho com clientes na SquadHub é integrar as ferramentas que uma pequena empresa já usa: um ERP, uma plataforma de reservas, uma caixa de e-mail e o Monday.com como o lugar onde a equipe trabalha. Dois desses sistemas mostram bem o padrão.
+Boa parte do meu trabalho com clientes na SquadHub foi integrar as ferramentas que uma pequena empresa já usa: um ERP, uma plataforma de reservas, uma caixa de e-mail e o Monday.com como o lugar onde a equipe trabalha. Dois desses sistemas mostram bem o padrão.
 
 ## 1. Sincronização de estoque ERP → Monday.com
 

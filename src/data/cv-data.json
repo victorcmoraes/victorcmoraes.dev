@@ -18,13 +18,13 @@
   "CV": {
     "en": {
       "LOCATION": "Olinda, Pernambuco, Brazil | Remote",
-      "HEADLINE": "Software Engineer | Backend, API Integrations, Automation & Production Systems",
-      "SUMMARY": "Software Engineer focused on backend systems, REST APIs, API integrations, workflow automation, operational data, and production-ready internal tools. Experience with Python, Java, SQL, PostgreSQL, Oracle, SQL Server, Docker, CI/CD, GitHub Actions, Azure, Azure DevOps, Linux, and PowerShell. I build data synchronization flows, relational database routines, webhooks, automation scripts, and backend services that reduce manual work and improve operational reliability."
+      "HEADLINE": "Backend Software Engineer | APIs and integrations across ERPs, CRMs and internal systems",
+      "SUMMARY": "Software engineer focused on backend and integrations: I connect ERPs, CRMs and booking platforms to the tools teams already work in, with idempotent writes, dry runs, tests against a real database and CI."
     },
     "pt": {
       "LOCATION": "Olinda, Pernambuco, Brasil | Remoto",
-      "HEADLINE": "Engenheiro de Software | Backend, Integrações de APIs, Automação & Sistemas em Produção",
-      "SUMMARY": "Engenheiro de Software com foco em backend, APIs REST, integrações de APIs, automação de workflows, dados operacionais e ferramentas internas em produção. Experiência com Python, Java, SQL, PostgreSQL, Oracle, SQL Server, Docker, CI/CD, GitHub Actions, Azure, Azure DevOps, Linux e PowerShell. Construo fluxos de sincronização de dados, rotinas em bancos relacionais, webhooks, scripts de automação e serviços backend que reduzem trabalho manual e melhoram a confiabilidade operacional."
+      "HEADLINE": "Engenheiro de Software Backend | APIs e integrações entre ERPs, CRMs e sistemas internos",
+      "SUMMARY": "Engenheiro de software com foco em backend e integrações: ligo ERPs, CRMs e plataformas de reserva às ferramentas em que as equipes já trabalham, com escrita idempotente, dry-run, testes em banco real e CI."
     }
   }
 }

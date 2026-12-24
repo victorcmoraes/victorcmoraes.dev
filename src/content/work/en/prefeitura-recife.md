@@ -1,12 +1,13 @@
 ---
-company: "Prefeitura do Recife (PIBID/CAPES)"
-role: "Software Developer Intern"
+company: "Recife City Hall (Prefeitura do Recife)"
+role: "IT Intern"
 location: "Recife, Brazil"
-dateStart: "2023-04-01"
+dateStart: "2023-07-01"
 dateEnd: "2024-01-01"
 type: "Internship"
 highlights:
-  - "Developed low-level embedded software using C/C++ for robotics, applying concepts of memory management, real-time processing, and hardware-software interfacing."
+  - "Developed low-level C/C++ software for robotics, with memory management and hardware-software interfacing."
+  - "Provided technical support and guidance to users."
 tools:
   - "C"
   - "C++"
