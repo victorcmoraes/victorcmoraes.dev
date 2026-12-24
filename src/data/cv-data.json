@@ -19,12 +19,12 @@
     "en": {
       "LOCATION": "Olinda, Pernambuco, Brazil | Remote",
       "HEADLINE": "Backend Software Engineer | APIs and integrations across ERPs, CRMs and internal systems",
-      "SUMMARY": "Software engineer focused on backend and integrations: I connect ERPs, CRMs and booking platforms to the tools teams already work in, with idempotent writes, dry runs, tests against a real database and CI."
+      "SUMMARY": "Software engineer focused on backend, integrations and automation across ERPs, CRMs and internal systems. Experience with REST and GraphQL APIs, relational databases, ETL, automated tests and CI/CD."
     },
     "pt": {
       "LOCATION": "Olinda, Pernambuco, Brasil | Remoto",
       "HEADLINE": "Engenheiro de Software Backend | APIs e integrações entre ERPs, CRMs e sistemas internos",
-      "SUMMARY": "Engenheiro de software com foco em backend e integrações: ligo ERPs, CRMs e plataformas de reserva às ferramentas em que as equipes já trabalham, com escrita idempotente, dry-run, testes em banco real e CI."
+      "SUMMARY": "Engenheiro de software com foco em backend, integrações e automações entre ERPs, CRMs e sistemas internos. Experiência com APIs REST e GraphQL, bancos relacionais, ETL, testes automatizados e CI/CD."
     }
   }
 }

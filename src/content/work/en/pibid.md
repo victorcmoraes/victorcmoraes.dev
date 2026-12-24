@@ -6,7 +6,7 @@ dateStart: "2023-01-01"
 dateEnd: "2024-01-01"
 type: "Fellowship"
 highlights:
-  - "Software for technology education and robotics, covering embedded systems, plus technology fairs."
+  - "Development of software for teaching programming, robotics and embedded systems, and organization of technology fairs."
 tools:
   - "Robotics"
   - "Embedded systems"

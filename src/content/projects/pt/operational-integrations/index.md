@@ -15,10 +15,10 @@ stack:
   - "GitHub Actions"
   - "Gmail API"
 cvOrder: 2
-cvTitle: "Integrações Operacionais | ERP, plataforma de reservas e Monday.com"
+cvTitle: "Integrações Operacionais | ERP, reservas e ferramentas de gestão"
 cvBullets:
-  - "Sincronização de estoque ERP → Monday.com de hora em hora em Python, com modo dry-run, escrita de volta só após aprovação, auditoria de duplicados e jobs agendados no GitHub Actions."
-  - "Pipeline serverless de confirmações de reserva na Vercel, com locks no Redis, idempotência por destinatário e revisão humana antes de qualquer envio de documentos."
+  - "Sincronização agendada de estoque, custo e preço entre um ERP e a ferramenta de gestão da equipe, em Python, com dry-run e escrita de volta só após aprovação."
+  - "Pipeline serverless de confirmações de reserva, com locks no Redis, idempotência por destinatário e revisão humana antes do envio de documentos."
 ---
 
 Boa parte do meu trabalho com clientes na SquadHub foi integrar as ferramentas que uma pequena empresa já usa: um ERP, uma plataforma de reservas, uma caixa de e-mail e o Monday.com como o lugar onde a equipe trabalha. Dois desses sistemas mostram bem o padrão.

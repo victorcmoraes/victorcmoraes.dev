@@ -6,10 +6,11 @@ dateStart: "2026-11-01"
 dateEnd: "current"
 type: "Contract"
 highlights:
-  - "Own the company's technology: map processes with leadership and the teams, and fit the ERP and Monday.com to the operation."
-  - "Build and maintain integrations, automations and web applications in Python, with APIs, webhooks and automated tests."
-  - "Bring data from several systems together into metrics and dashboards for management."
-  - "Run Microsoft 365, cloud (AWS), networks, access and backups, and support users."
+  - "Responsible for technology across operations in Brazil and the US, covering business systems, software, data and infrastructure."
+  - "Process mapping with business teams and fitting business systems to the operation."
+  - "Development of integrations, automations and web applications in Python, with REST APIs, webhooks and automated tests."
+  - "Consolidation of data from different systems into metrics and dashboards for management."
+  - "Administration of cloud (AWS), networks, access and backups, plus user support."
 tools:
   - "Python"
   - "REST APIs"
@@ -18,7 +19,6 @@ tools:
   - "GitHub Actions"
   - "Vercel"
   - "AWS"
-  - "Microsoft 365"
   - "PowerShell"
   - "Networking"
 ---

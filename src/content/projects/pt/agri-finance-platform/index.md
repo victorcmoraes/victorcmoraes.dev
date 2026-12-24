@@ -19,9 +19,8 @@ stack:
 cvOrder: 1
 cvTitle: "Plataforma de Finanças e Risco de Crédito Agrícola | Sistema privado de cliente"
 cvBullets:
-  - "Desenvolvedor principal (cerca de 85% dos commits) de uma plataforma multi-tenant em NestJS, Prisma, PostgreSQL e Next.js para projeções financeiras de propriedades rurais, rating de crédito e relatórios."
-  - "Construí um quality gate com 12 jobs no GitHub Actions: e2e de API em PostgreSQL efêmero, Playwright em desktop, tablet e mobile, fixtures financeiras golden com checksum, backup/restore e teste de carga."
-  - "Escrevi um caso de teste calculado à mão que expôs KPIs contraditórios entre endpoints e desenhei um cutover em modo shadow para o novo motor financeiro."
+  - "Desenvolvedor principal de uma plataforma multi-tenant em NestJS, Prisma, PostgreSQL e Next.js para projeções financeiras, rating de crédito e relatórios."
+  - "Pipeline de qualidade no GitHub Actions, com testes de API em PostgreSQL real, Playwright em desktop, tablet e mobile e casos financeiros calculados à mão."
 ---
 
 Uma plataforma multi-tenant para uma consultoria do agronegócio. Ela projeta receita, custos, EBITDA, ponto de equilíbrio, fluxo de caixa e endividamento de uma propriedade rural, avalia o risco de crédito e gera os relatórios entregues ao cliente. Dois desenvolvedores trabalharam nela; escrevi cerca de 85% dos commits, incluindo todo o pipeline de CI.

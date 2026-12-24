@@ -6,10 +6,11 @@ dateStart: "2026-11-01"
 dateEnd: "current"
 type: "PJ"
 highlights:
-  - "Respondo pela tecnologia da empresa: mapeio processos com a diretoria e as equipes e adapto o ERP e o Monday.com à operação."
-  - "Desenvolvo e mantenho integrações, automações e aplicações web em Python, com APIs, webhooks e testes automatizados."
-  - "Reúno dados de vários sistemas em indicadores e painéis para a gestão."
-  - "Administro Microsoft 365, nuvem (AWS), redes, acessos e backups, e dou suporte aos usuários."
+  - "Responsável pela área de tecnologia em operações no Brasil e nos EUA, com atuação em sistemas de gestão, software, dados e infraestrutura."
+  - "Mapeamento de processos com as áreas de negócio e adequação dos sistemas de gestão à operação."
+  - "Desenvolvimento de integrações, automações e aplicações web em Python, com APIs REST, webhooks e testes automatizados."
+  - "Consolidação de dados de diferentes sistemas em indicadores e painéis para a gestão."
+  - "Administração de nuvem (AWS), redes, acessos e backups, além do suporte aos usuários."
 tools:
   - "Python"
   - "APIs REST"
@@ -18,7 +19,6 @@ tools:
   - "GitHub Actions"
   - "Vercel"
   - "AWS"
-  - "Microsoft 365"
   - "PowerShell"
   - "Redes"
 ---

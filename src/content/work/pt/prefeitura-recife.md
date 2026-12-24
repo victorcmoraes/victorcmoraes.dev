@@ -6,8 +6,7 @@ dateStart: "2023-07-01"
 dateEnd: "2024-01-01"
 type: "Estágio"
 highlights:
-  - "Software de baixo nível em C/C++ para robótica, com gerenciamento de memória e interface hardware-software."
-  - "Suporte técnico e orientação a usuários."
+  - "Desenvolvimento de software de baixo nível em C/C++ para projetos de robótica e suporte técnico a usuários."
 tools:
   - "C"
   - "C++"
